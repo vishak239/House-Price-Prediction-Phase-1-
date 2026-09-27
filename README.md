@@ -2,6 +2,8 @@
 
 A first-phase machine-learning notebook that predicts house sale prices with scikit-learn and compares two regression models.
 
+I built it as a first end-to-end regression workflow on a practice dataset: load data, clean it, train, evaluate and plot.
+
 ## Overview
 
 The notebook loads a tabular housing dataset, fills missing values, splits the data into training and test sets, and trains two models on the same split:
@@ -74,6 +76,10 @@ The saved notebook output reports these test-set MAE values:
 | Random Forest Regressor | ≈ 20,889 |
 
 These numbers come from a single train–test split of a practice dataset. They are not a benchmark.
+
+## Status
+
+Phase 1 is complete as a single-notebook baseline. The dataset file is not included in this repository.
 
 ## Future Improvements
 
